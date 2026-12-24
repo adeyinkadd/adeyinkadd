@@ -27,6 +27,12 @@ I study medicine, biochemistry and computer science. Most biomedical data cannot
 
 ![Tools](https://skillicons.dev/icons?i=py,js,html,css,git,githubactions,linux,vercel,pytorch,sklearn&perline=10)
 
+## Side stuff
+
+Casual things I build.
+
+- [Recite](https://numbered-to-apa.vercel.app): switches a Word manuscript between numbered and APA citations. I made it for my coursemates and lecturers.
+
 ## Find me
 
 [Website](https://davidadeyinka.vercel.app) | [Hugging Face](https://huggingface.co/Davidade1) | [Email](mailto:adeyinkad46@gmail.com)
