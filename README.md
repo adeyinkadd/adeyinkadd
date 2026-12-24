@@ -12,14 +12,14 @@ I study medicine, biochemistry and computer science. Most biomedical data cannot
 
 | If you build... | Look at | What you will find |
 | :-- | :-- | :-- |
-| **Software** | [Leaf Receipts](https://github.com/adeyinkadd/Leaf-Reciepts) | A full application with no backend: the whole graph database is one 712 KB file in the repo and also runs in the browser through WebAssembly. Python, Cypher, JavaScript, an MCP server, automated tests and CI, and a [live demo](https://adeyinkadd.github.io/Leaf-Reciepts/). |
+| **Software** | [Tickoff](https://github.com/adeyinkadd/tickoff) | A to-do web app with accounts, shared lists, sync across devices and due-time reminders, installable on a phone. Next.js, TypeScript and PostgreSQL, with password reset, login limits and automated tests on every push. Built by a five-person team that I led, for the ATF AI Challenge. [Live app](https://tickoff-lyart.vercel.app). |
 | **Machine learning** | [Handwriting benchmark](https://github.com/adeyinkadd/nigerian-clinical-handwriting-benchmark) | A zero-shot benchmark of seven vision-language models on 60 handwritten clinical records. CER and WER scoring, exact-match scoring where a near miss changes the meaning (50 mg is not 500 mg), Friedman and Wilcoxon tests, and every table regenerated from scripts. |
-| **Bioinformatics, computational biology and drug discovery** | [Leaf Receipts](https://github.com/adeyinkadd/Leaf-Reciepts) | A knowledge graph of 101 Nigerian plant compounds linked to targets. A claim only counts as verified when someone has signed it against a primary paper, and a prediction by structural analogy is never presented as fact. |
+| **Bioinformatics, computational biology and drug discovery** | [Leaf Receipts](https://github.com/adeyinkadd/Leaf-Reciepts) | A knowledge graph of 101 Nigerian plant compounds linked to targets. A claim only counts as verified when someone has signed it against a primary paper, and a prediction by structural analogy is never presented as fact. The whole graph runs in the browser with no backend, with an MCP server and a [live demo](https://adeyinkadd.github.io/Leaf-Reciepts/). |
 | **Healthcare data and AI** | [African Medical Records dataset](https://huggingface.co/datasets/Nigeria-Health-data-OCR-pipeline/African-Medical-Records) | A corpus of handwritten clinical records written by 15 contributors from a network of 110+ volunteers and typed out as ground truth, released under CC-BY 4.0. |
 
 ## What I work with
 
-**Software.** Python, JavaScript, SQL, Cypher, Git, GitHub Actions, Linux, WebAssembly, MCP.
+**Software.** Python, JavaScript, TypeScript, React, Next.js, SQL, PostgreSQL, Cypher, Git, GitHub Actions, Linux, WebAssembly, MCP.
 
 **Machine learning.** PyTorch, scikit-learn, vision-language model evaluation, benchmark design, LoRA fine-tuning, non-parametric statistics.
 
